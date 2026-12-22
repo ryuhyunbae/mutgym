@@ -9,3 +9,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://ryuhyunbae.github.io/mutgym/sitemap.xml
